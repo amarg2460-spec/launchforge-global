@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LaunchForge Global — Zero-Investment Business Builder, Calculators &amp; AI Consultation</title>
+    <meta name="description" content="Global zero-investment launch studio with Viability Gate, 4-basis market segmentation, UVP generator, TAM/SAM/SOM calculator, 36-month financial planner, 6 AI employee consultants, CRM, and real-time chat support." />
+    <meta name="theme-color" content="#090A0D" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23090A0D'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23D4A03E' stroke-width='2.2'/%3E%3Cpath d='M7 16h18M16 7a13 13 0 0 1 0 18M16 7a13 13 0 0 0 0 18' fill='none' stroke='%232EBFA5' stroke-width='1.5'/%3E%3C/svg%3E" />
+    <script>
+      try {
+        var t = localStorage.getItem("lfg_theme");
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand" id="brand-home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="8.5" stroke="var(--accent-primary)" stroke-width="2" />
+              <path d="M3.8 12h16.4M12 3.5c2.6 2.7 2.6 14.3 0 17M12 3.5c-2.6 2.7-2.6 14.3 0 17" stroke="var(--accent-secondary)" stroke-width="1.4" />
+            </svg>
+          </span>
+          <span>LaunchForge</span>
+          <span class="brand-sub">Global OS</span>
+        </a>
+
+        <nav class="nav-tabs" role="tablist" aria-label="Primary Workspace" id="primary-tablist">
+          <button type="button" class="nav-tab" role="tab" id="tab-home" aria-controls="view-home" aria-selected="true" data-view="home">Home</button>
+          <button type="button" class="nav-tab" role="tab" id="tab-viability" aria-controls="view-viability" aria-selected="false" data-view="viability">Viability Gate</button>
+          <button type="button" class="nav-tab" role="tab" id="tab-market" aria-controls="view-market" aria-selected="false" data-view="market">Market Lab</button>
+          <button type="button" class="nav-tab" role="tab" id="tab-calculators" aria-controls="view-calculators" aria-selected="false" data-view="calculators">Calculators</button>
+          <button type="button" class="nav-tab" role="tab" id="tab-consult" aria-controls="view-consult" aria-selected="false" data-view="consult">AI Consultants</button>
+          <button type="button" class="nav-tab" role="tab" id="tab-sales" aria-controls="view-sales" aria-selected="false" data-view="sales">Sales &amp; CRM</button>
+          <button type="button" class="nav-tab" role="tab" id="tab-launch" aria-controls="view-launch" aria-selected="false" data-view="launch">Launch Kit</button>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" title="Toggle Dark/Light Theme">
+            <svg id="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg id="icon-moon" hidden width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <button type="button" id="mobile-menu-btn" class="icon-btn mobile-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav id="mobile-nav" class="mobile-nav" hidden aria-label="Mobile Navigation"></nav>
+
+    <main id="main-content" class="container">
+
+      <!-- 1. HOME -->
+      <section id="view-home" class="view-panel" role="tabpanel" aria-labelledby="tab-home">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">GLOBAL ZERO-INVESTMENT LAUNCH OS · V1.0</p>
+            <h1 class="hero-title">Validate, price, automate &amp; sell globally — with $0 upfront capital.</h1>
+            <p class="hero-lead">
+              An end-to-end business operating system with working TAM/SAM/SOM, 4-basis segmentation, UVP, $0 marketing &amp; 36-month financial calculators, 6 specialist AI employee consultants, client CRM, proposal builder, and instant chat support.
+            </p>
+            <div class="hero-ctas">
+              <button type="button" class="btn btn--primary" data-goto="viability">Run Viability Gate</button>
+              <button type="button" class="btn" data-goto="calculators">Open Financial &amp; TAM Tools</button>
+              <button type="button" class="btn" data-open-chat="true">Live Chat Support</button>
+            </div>
+            <div class="hero-metrics">
+              <div><div class="metric-val mono">$0</div><div class="metric-lbl">Fixed Burn</div></div>
+              <div><div class="metric-val mono">6</div><div class="metric-lbl">Global Tiers</div></div>
+              <div><div class="metric-val mono">6</div><div class="metric-lbl">AI Advisors</div></div>
+              <div><div class="metric-val mono">36 mo</div><div class="metric-lbl">P&amp;L Engine</div></div>
+            </div>
+          </div>
+          <figure class="hero-frame" style="margin:0;">
+            <img src="assets/hero-globe.jpg" width="1344" height="756" alt="Matte obsidian globe sculpture intersected by brushed brass latitude rings and smoked glass planes on dark charcoal slate" />
+            <figcaption class="hero-caption">
+              <span class="mono" style="color:var(--accent-primary);">GATE VERDICT · CONDITIONAL GO</span>
+              <span class="muted">Productized B2B Sprints + Free Diagnostic Tools</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Executive Viability Banner -->
+        <div style="margin-top:32px;" class="grid-3">
+          <div class="surface-block">
+            <span class="badge badge--go">Why Conditional Go</span>
+            <h2 style="font-size:1.15rem; margin:12px 0 8px;">Fix Micro-SaaS Churn First</h2>
+            <p class="secondary" style="font-size:0.9rem; margin:0;">
+              A generic FirstMRR clone at $0 ads faces brutal competition and <strong>~6.2%/mo churn</strong> under $25 ARPU (ChartMogul 2026). Pairing free tools with <strong>$299–$1,499 fixed-fee sprints</strong> generates real profit from just <strong>2 clients/month</strong>.
+            </p>
+          </div>
+          <div class="surface-block">
+            <span class="badge badge--info">Global Reach + PPP</span>
+            <h2 style="font-size:1.15rem; margin:12px 0 8px;">1.57B Global Independents</h2>
+            <p class="secondary" style="font-size:0.9rem; margin:0;">
+              Charge full USD ($39/mo · $1,499 sprint) in North America &amp; Europe while automatically adjusting for purchasing power in India (₹999/mo · ₹24,999), SEA/MENA, and LatAm.
+            </p>
+          </div>
+          <div class="surface-block">
+            <span class="badge badge--pilot">Honest Automation Limit</span>
+            <h2 style="font-size:1.15rem; margin:12px 0 8px;">~85% Automated · Owner-Owned</h2>
+            <p class="secondary" style="font-size:0.9rem; margin:0;">
+              Calculators, proposals, AI advice, CRM logging, email alerts &amp; content scripts run automatically. <strong>You still own</strong> bank/payment KYC, social logins, legal sign-off, and client calls.
+            </p>
+          </div>
+        </div>
+
+        <!-- Verified 2026 Benchmarks Table -->
+        <div class="surface-block" style="margin-top:24px;">
+          <div class="row-between" style="margin-bottom:14px;">
+            <div>
+              <h2 style="font-size:1.2rem; margin:0;">Verified 2025–2026 Global Market Benchmarks</h2>
+              <p class="muted" style="font-size:0.84rem; margin:4px 0 0;">Real public citations grounding every calculator and forecast in this workspace.</p>
+            </div>
+            <button type="button" class="btn btn--sm" data-goto="market">Explore 4-Basis Segmentation →</button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Metric</th><th>Verified Figure</th><th>Context</th><th>Source</th></tr>
+              </thead>
+              <tbody id="home-benchmarks-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Quick Tool Launcher -->
+        <div class="surface-block" style="margin-top:24px;">
+          <h2 style="font-size:1.2rem; margin:0 0 14px;">Inside Your Operating System</h2>
+          <div class="grid-4">
+            <button type="button" class="agent-card" data-goto="viability">
+              <span class="mono muted" style="font-size:0.72rem;">01 / GATE</span>
+              <strong>Viability Go/No-Go</strong>
+              <span class="muted" style="font-size:0.82rem;">Score demand, WTP, moat &amp; zero-budget reach before building.</span>
+            </button>
+            <button type="button" class="agent-card" data-goto="market">
+              <span class="mono muted" style="font-size:0.72rem;">02 / STRATEGY</span>
+              <strong>Segmentation &amp; UVP</strong>
+              <span class="muted" style="font-size:0.82rem;">4-basis global personas, PPP rates &amp; Value Equation builder.</span>
+            </button>
+            <button type="button" class="agent-card" data-goto="calculators">
+              <span class="mono muted" style="font-size:0.72rem;">03 / FINANCE</span>
+              <strong>TAM · Budget · P&amp;L</strong>
+              <span class="muted" style="font-size:0.82rem;">Bottom-up sizing, $0 time allocator &amp; 36-month cash model.</span>
+            </button>
+            <button type="button" class="agent-card" data-goto="consult">
+              <span class="mono muted" style="font-size:0.72rem;">04 / EXECUTION</span>
+              <strong>6 AI Advisors + CRM</strong>
+              <span class="muted" style="font-size:0.82rem;">Consultations, proposals, scripts, chat &amp; webhook alerts.</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. VIABILITY GATE -->
+      <section id="view-viability" class="view-panel" hidden role="tabpanel" aria-labelledby="tab-viability">
+        <div class="section-head">
+          <p class="eyebrow">01 / DISCIPLINED GO / NO-GO GATE</p>
+          <h2>Only build when revenue probability is high.</h2>
+          <p>Score your offer across 6 weighted criteria. Adjust sliders to test LaunchForge Global, a FirstMRR clone, or any business idea of your own.</p>
+        </div>
+
+        <div class="chip-row" style="margin-bottom:20px;">
+          <button type="button" class="chip" id="v-preset-hybrid" data-active="true">Preset: LaunchForge Hybrid (B2B + Tools)</button>
+          <button type="button" class="chip" id="v-preset-clone">Preset: Generic FirstMRR Clone ($0 Ads)</button>
+          <button type="button" class="chip" id="v-preset-niche">Preset: Vertical AI Automation Sprint</button>
+        </div>
+
+        <div class="grid-2">
+          <div class="surface-block stack">
+            <div class="field">
+              <label for="v-idea">Business / Offer Name</label>
+              <input id="v-idea" class="input" type="text" maxlength="160" value="LaunchForge Global (Productized B2B Sprints + Free Diagnostic Tools)" />
+            </div>
+            <div class="field">
+              <label for="v-demand"><span>Demand &amp; Pain Urgency (22%)</span><span id="v-demand-val" class="mono">8/10</span></label>
+              <input id="v-demand" class="range" type="range" min="1" max="10" value="8" />
+            </div>
+            <div class="field">
+              <label for="v-wtp"><span>Proven Willingness to Pay (22%)</span><span id="v-wtp-val" class="mono">8/10</span></label>
+              <input id="v-wtp" class="range" type="range" min="1" max="10" value="8" />
+            </div>
+            <div class="field">
+              <label for="v-zero"><span>Reachable at $0 Cash Budget (18%)</span><span id="v-zero-val" class="mono">8/10</span></label>
+              <input id="v-zero" class="range" type="range" min="1" max="10" value="8" />
+            </div>
+            <div class="field">
+              <label for="v-moat"><span>Differentiation / Defensibility (14%)</span><span id="v-moat-val" class="mono">7/10</span></label>
+              <input id="v-moat" class="range" type="range" min="1" max="10" value="7" />
+            </div>
+            <div class="field">
+              <label for="v-speed"><span>Speed to First Paid Delivery (12%)</span><span id="v-speed-val" class="mono">9/10</span></label>
+              <input id="v-speed" class="range" type="range" min="1" max="10" value="9" />
+            </div>
+            <div class="field">
+              <label for="v-margin"><span>Gross Margin / Low Delivery Cost (12%)</span><span id="v-margin-val" class="mono">9/10</span></label>
+              <input id="v-margin" class="range" type="range" min="1" max="10" value="9" />
+            </div>
+          </div>
+
+          <div class="surface-block stack" id="v-result-panel" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- 3. MARKET LAB: 4-BASIS SEGMENTATION + UVP BUILDER -->
+      <section id="view-market" class="view-panel" hidden role="tabpanel" aria-labelledby="tab-market">
+        <div class="section-head">
+          <p class="eyebrow">02 / GLOBAL MARKET LAB</p>
+          <h2>4-Basis Global Segmentation &amp; UVP Studio.</h2>
+          <p>Stop targeting "everyone." Segment by Demographics, Psychographics, Behavior, and Geography with PPP-adjusted global pricing — then craft a sharp Value Proposition.</p>
+        </div>
+
+        <div class="subtabs" role="tablist" aria-label="Market Lab tools">
+          <button type="button" class="subtab" role="tab" id="mtab-seg" aria-selected="true" data-mtab="seg">4-Basis Global Segmentation</button>
+          <button type="button" class="subtab" role="tab" id="mtab-uvp" aria-selected="false" data-mtab="uvp">UVP &amp; Value Equation Builder</button>
+        </div>
+
+        <!-- Segmentation Sub-panel -->
+        <div id="mpanel-seg" class="stack">
+          <div class="surface-block">
+            <div class="row-between" style="margin-bottom:14px;">
+              <h3 style="margin:0;">Select a Global Market Tier</h3>
+              <button type="button" class="btn btn--sm" id="export-seg-md">Copy All Segments (Markdown)</button>
+            </div>
+            <div class="chip-row" id="geo-chips" style="margin-bottom:18px;"></div>
+            <div id="geo-detail"></div>
+          </div>
+
+          <div class="surface-block">
+            <h3 style="margin:0 0 12px;">Global PPP Comparison Matrix</h3>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Region</th><th>Tier</th><th>PPP Mult.</th><th>Self-Serve Sub</th><th>Done-With-You Sprint</th><th>Top $0 Channels</th></tr>
+                </thead>
+                <tbody id="geo-matrix-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- UVP Builder Sub-panel -->
+        <div id="mpanel-uvp" hidden class="grid-2">
+          <div class="surface-block stack">
+            <div class="field"><label for="u-aud">Target Audience (Specific Segment)</label><input id="u-aud" class="input" type="text" maxlength="160" value="solo founders & micro-agencies worldwide" /></div>
+            <div class="field"><label for="u-pain">Core Pain / Cost of Inaction</label><input id="u-pain" class="input" type="text" maxlength="180" value="wasting months guessing what to build with zero paying clients" /></div>
+            <div class="field"><label for="u-outcome">Dream Measurable Outcome</label><input id="u-outcome" class="input" type="text" maxlength="180" value="launch a validated, client-ready digital offer" /></div>
+            <div class="field"><label for="u-time">Timeframe</label><input id="u-time" class="input" type="text" maxlength="60" value="14 days" /></div>
+            <div class="field"><label for="u-proof">Proof / Unfair Mechanism</label><input id="u-proof" class="input" type="text" maxlength="200" value="6 interactive business calculators, 6 AI advisors, and strict QA release gates" /></div>
+            <div class="field"><label for="u-risk">Risk Reversal / Guarantee</label><input id="u-risk" class="input" type="text" maxlength="200" value="free standalone diagnostic tools + revision loop until acceptance criteria pass" /></div>
+
+            <div class="form-grid" style="padding-top:8px; border-top:1px solid var(--border-subtle);">
+              <div class="field"><label for="u-dream"><span>Dream Outcome</span><span id="u-dream-val" class="mono">9</span></label><input id="u-dream" class="range" type="range" min="1" max="10" value="9" /></div>
+              <div class="field"><label for="u-like"><span>Perceived Likelihood</span><span id="u-like-val" class="mono">8</span></label><input id="u-like" class="range" type="range" min="1" max="10" value="8" /></div>
+              <div class="field"><label for="u-delay"><span>Time Delay (1=fast)</span><span id="u-delay-val" class="mono">3</span></label><input id="u-delay" class="range" type="range" min="1" max="10" value="3" /></div>
+              <div class="field"><label for="u-effort"><span>Effort (1=easy)</span><span id="u-effort-val" class="mono">3</span></label><input id="u-effort" class="range" type="range" min="1" max="10" value="3" /></div>
+            </div>
+          </div>
+
+          <div class="surface-block stack" id="u-output" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- 4. CALCULATORS: TAM/SAM/SOM + MARKETING BUDGET + 36-MO FINANCIAL PLANNER -->
+      <section id="view-calculators" class="view-panel" hidden role="tabpanel" aria-labelledby="tab-calculators">
+        <div class="section-head">
+          <p class="eyebrow">03 / INTERACTIVE FINANCIAL &amp; MARKET ENGINE</p>
+          <h2>TAM / SAM / SOM, $0 Marketing Budget &amp; 3-Year P&amp;L.</h2>
+          <p>Every calculation runs deterministically in real time using verified 2026 gateway fees (Razorpay, Stripe, Polar, Lemon Squeezy) and honest downside modeling.</p>
+        </div>
+
+        <div class="subtabs" role="tablist" aria-label="Calculators">
+          <button type="button" class="subtab" role="tab" id="ctab-tam" aria-selected="true" data-ctab="tam">TAM / SAM / SOM</button>
+          <button type="button" class="subtab" role="tab" id="ctab-mkt" aria-selected="false" data-ctab="mkt">Marketing Budget &amp; Channels</button>
+          <button type="button" class="subtab" role="tab" id="ctab-fin" aria-selected="false" data-ctab="fin">36-Month Financial Planner</button>
+        </div>
+
+        <!-- TAM/SAM/SOM -->
+        <div id="cpanel-tam" class="stack">
+          <div class="chip-row" id="tam-preset-chips"></div>
+          <div class="grid-2">
+            <div class="surface-block stack">
+              <div class="field"><label for="t-univ">Global Target Universe (Accounts/Founders)</label><input id="t-univ" class="input mono" type="number" min="100" step="1000" value="15000000" /></div>
+              <div class="field"><label for="t-elig"><span>SAM Eligible % (Active Pain &amp; Digital Fit)</span><span id="t-elig-val" class="mono">25%</span></label><input id="t-elig" class="range" type="range" min="1" max="100" value="25" /></div>
+              <div class="field"><label for="t-reach"><span>Reachable % (Organic Channels / Language)</span><span id="t-reach-val" class="mono">12%</span></label><input id="t-reach" class="range" type="range" min="1" max="100" value="12" /></div>
+              <div class="field"><label for="t-arpu">Annual Revenue per Customer (USD / Year)</label><input id="t-arpu" class="input mono" type="number" min="10" step="10" value="348" /></div>
+              <div class="field"><label for="t-share"><span>SOM Target Capture % (Year 1–3 Realistic)</span><span id="t-share-val" class="mono">0.25%</span></label><input id="t-share" class="range" type="range" min="0.05" max="5" step="0.05" value="0.25" /></div>
+              <p id="t-note" class="muted" style="font-size:0.82rem; margin:0;"></p>
+            </div>
+            <div class="surface-block stack" id="t-output" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <!-- Marketing Budget -->
+        <div id="cpanel-mkt" hidden class="stack">
+          <div class="grid-2">
+            <div class="surface-block stack">
+              <div class="chip-row">
+                <button type="button" class="chip" id="m-mode-zero" data-active="true">$0 Cash Mode (Organic Only)</button>
+                <button type="button" class="chip" id="m-mode-reinvest">Reinvest-From-Revenue Mode</button>
+              </div>
+              <div class="field"><label for="m-hours"><span>Your Available Hours / Week</span><span id="m-hours-val" class="mono">15 hrs</span></label><input id="m-hours" class="range" type="range" min="2" max="50" value="15" /></div>
+              <div id="m-reinvest-fields" hidden class="stack">
+                <div class="field"><label for="m-mrr">Current Monthly Revenue (USD)</label><input id="m-mrr" class="input mono" type="number" min="0" step="50" value="1500" /></div>
+                <div class="field"><label for="m-rpct"><span>Reinvestment % of Revenue</span><span id="m-rpct-val" class="mono">25%</span></label><input id="m-rpct" class="range" type="range" min="5" max="50" value="25" /></div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-lbl">Golden Sequencing Rule</div>
+                <div style="font-size:0.88rem; margin-top:4px;" class="secondary">Dominate <strong>1 Core Channel</strong> (Direct Value Outreach or Short-Form Video) for 100 days before adding paid ads. Never spend cash before 3 clients prove conversion.</div>
+              </div>
+            </div>
+            <div class="surface-block stack" id="m-output" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <!-- Financial Planner -->
+        <div id="cpanel-fin" hidden class="stack">
+          <div class="row-between">
+            <div class="chip-row">
+              <button type="button" class="chip" data-scenario="conservative">Conservative (0.55×)</button>
+              <button type="button" class="chip" data-scenario="base" data-active="true">Base Plan (1×)</button>
+              <button type="button" class="chip" data-scenario="upside">Upside (1.5×)</button>
+            </div>
+            <button type="button" class="btn btn--sm" id="export-fin-csv">Export 36-Mo CSV</button>
+          </div>
+
+          <div class="grid-2">
+            <div class="surface-block stack">
+              <div class="form-grid">
+                <div class="field"><label for="f-region">Global PPP Pricing Preset</label><select id="f-region" class="select"></select></div>
+                <div class="field"><label for="f-gateway">Payment Gateway (2026 Rates)</label><select id="f-gateway" class="select"></select></div>
+              </div>
+              <p id="f-gw-note" class="muted" style="font-size:0.78rem; margin:-8px 0 0;"></p>
+              <div class="form-grid">
+                <div class="field"><label for="f-vis">Starting Monthly Visitors</label><input id="f-vis" class="input mono" type="number" min="0" step="100" value="1500" /></div>
+                <div class="field"><label for="f-growth">Monthly Traffic Growth %</label><input id="f-growth" class="input mono" type="number" min="0" max="40" step="1" value="8" /></div>
+                <div class="field"><label for="f-lead">Lead Capture Rate %</label><input id="f-lead" class="input mono" type="number" min="0" max="50" step="0.5" value="8" /></div>
+                <div class="field"><label for="f-subconv">Lead → Subscription %</label><input id="f-subconv" class="input mono" type="number" min="0" max="50" step="0.5" value="4" /></div>
+                <div class="field"><label for="f-sprintconv">Lead → Sprint Sale %</label><input id="f-sprintconv" class="input mono" type="number" min="0" max="30" step="0.2" value="1.5" /></div>
+                <div class="field"><label for="f-churn">Monthly Sub Churn %</label><input id="f-churn" class="input mono" type="number" min="0.5" max="25" step="0.5" value="4" /></div>
+                <div class="field"><label for="f-subprice">Base Sub Price ($/mo USD)</label><input id="f-subprice" class="input mono" type="number" min="0" step="1" value="39" /></div>
+                <div class="field"><label for="f-sprintprice">Base Sprint Price ($ USD)</label><input id="f-sprintprice" class="input mono" type="number" min="0" step="50" value="999" /></div>
+                <div class="field"><label for="f-fixed">Fixed Monthly Cost ($ — $0 target!)</label><input id="f-fixed" class="input mono" type="number" min="0" step="10" value="0" /></div>
+                <div class="field"><label for="f-var">Variable / Partner Rev-Share %</label><input id="f-var" class="input mono" type="number" min="0" max="70" step="1" value="10" /></div>
+              </div>
+            </div>
+
+            <div class="surface-block stack" id="f-output" aria-live="polite"></div>
+          </div>
+
+          <div class="surface-block">
+            <h3 style="margin:0 0 12px;">36-Month Gross Revenue vs. Net Profit Curve</h3>
+            <div class="chart-box" id="f-chart-wrap"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. AI EMPLOYEE CONSULTATION DESK -->
+      <section id="view-consult" class="view-panel" hidden role="tabpanel" aria-labelledby="tab-consult">
+        <div class="section-head">
+          <p class="eyebrow">04 / AI EMPLOYEE CONSULTATION DESK</p>
+          <h2>Consult 6 specialist AI advisors anytime.</h2>
+          <p>Grounded in your installed Agency skills and connected directly to your live Viability Score, TAM/SAM/SOM, and Financial Model above.</p>
+        </div>
+
+        <div class="grid-3" id="agents-grid" style="margin-bottom:20px;"></div>
+
+        <div class="grid-2">
+          <div class="surface-block stack">
+            <div id="consult-active-header"></div>
+            <div class="field">
+              <label for="consult-brief">Describe your business, niche, or question</label>
+              <textarea id="consult-brief" class="textarea" maxlength="1500" placeholder="Example: I'm in India with ₹0 budget. I want to sell fixed-fee AI website & lead automation sprints to dentists and consultants in the US/UK and India."></textarea>
+            </div>
+            <div class="chip-row">
+              <button type="button" class="chip consult-preset" data-text="Launch a zero-investment global B2B website & automation sprint studio selling to US/UK SMBs from India">Global B2B Studio</button>
+              <button type="button" class="chip consult-preset" data-text="Replicate FirstMRR as a micro-SaaS subscription for Indian freelancers selling USD export services">India SaaS Export</button>
+              <button type="button" class="chip consult-preset" data-text="Automate lead capture, qualification, proposal drafting, and email alerts with ₹0 SaaS tools">Lead Automation</button>
+            </div>
+            <button type="button" class="btn btn--primary" id="consult-run">Run Specialist Consultation</button>
+          </div>
+          <div class="surface-block stack" id="consult-output" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- 6. SALES, PROPOSALS, CRM & WEBHOOK AUTOMATION -->
+      <section id="view-sales" class="view-panel" hidden role="tabpanel" aria-labelledby="tab-sales">
+        <div class="section-head">
+          <p class="eyebrow">05 / CLIENT ACQUISITION, PROPOSALS &amp; CRM</p>
+          <h2>Find clients, close deals &amp; automate lead alerts for $0.</h2>
+          <p>Every inquiry captured via Real-Time Support Chat or the form below logs into your local CRM and optionally pushes to your own free Google Sheets / Telegram / Slack / n8n webhook.</p>
+        </div>
+
+        <div class="subtabs" role="tablist" aria-label="Sales and CRM tools">
+          <button type="button" class="subtab" role="tab" id="stab-crm" aria-selected="true" data-stab="crm">Lead Pipeline &amp; Webhook</button>
+          <button type="button" class="subtab" role="tab" id="stab-proposal" aria-selected="false" data-stab="proposal">Proposal &amp; Invoice Builder</button>
+          <button type="button" class="subtab" role="tab" id="stab-scripts" aria-selected="false" data-stab="scripts">Global Sales Scripts</button>
+        </div>
+
+        <!-- CRM + Webhook -->
+        <div id="spanel-crm" class="stack">
+          <div class="grid-2">
+            <div class="surface-block stack">
+              <h3 style="margin:0;">Log New Client / Qualified Lead</h3>
+              <form id="crm-form" class="stack" novalidate>
+                <div class="form-grid">
+                  <div class="field"><label for="crm-name">Client Name *</label><input id="crm-name" class="input" required maxlength="120" /></div>
+                  <div class="field"><label for="crm-email">Work Email *</label><input id="crm-email" class="input" type="email" required maxlength="180" /></div>
+                  <div class="field"><label for="crm-region">Region</label><select id="crm-region" class="select"><option>North America (USD)</option><option>UK / EU / ANZ (USD/EUR)</option><option>India (INR PPP)</option><option>SEA / MENA</option><option>Latin America</option><option>Global / Other</option></select></div>
+                  <div class="field"><label for="crm-value">Est. Deal Value ($ USD)</label><input id="crm-value" class="input mono" type="number" min="0" step="50" value="999" /></div>
+                </div>
+                <div class="field"><label for="crm-need">Project Need / Pain Point</label><textarea id="crm-need" class="textarea" maxlength="1000" placeholder="Website redesign, SaaS MVP, QA tests, or lead-capture automation..."></textarea></div>
+                <div class="row-between">
+                  <button type="submit" class="btn btn--primary">Save Lead &amp; Trigger Webhook</button>
+                  <span id="crm-msg" class="mono muted" style="font-size:0.78rem;" aria-live="polite"></span>
+                </div>
+              </form>
+            </div>
+
+            <div class="surface-block stack">
+              <div class="row-between">
+                <h3 style="margin:0;">Zero-Cost Webhook Automation</h3>
+                <span class="badge badge--go">$0/mo Stack</span>
+              </div>
+              <p class="secondary" style="font-size:0.86rem; margin:0;">
+                Paste your free <strong>Google Sheets Apps Script</strong> URL (from <code>automations/google-apps-script-lead-webhook.js</code>) or an n8n/Discord/Slack webhook to forward every new lead &amp; chat escalation in real time.
+              </p>
+              <div class="field">
+                <label for="webhook-url">Optional HTTPS Webhook URL (stored locally in your browser)</label>
+                <input id="webhook-url" class="input mono" type="url" placeholder="https://script.google.com/macros/s/.../exec" />
+              </div>
+              <div class="chip-row">
+                <button type="button" class="btn btn--sm btn--primary" id="save-webhook">Save Webhook</button>
+                <button type="button" class="btn btn--sm" id="clear-webhook">Clear</button>
+                <button type="button" class="btn btn--sm" id="export-crm-csv">Export CRM CSV</button>
+              </div>
+              <div id="crm-kpis" class="grid-2" style="margin-top:4px;"></div>
+            </div>
+          </div>
+
+          <div class="surface-block">
+            <div class="row-between" style="margin-bottom:12px;">
+              <h3 style="margin:0;">Active Client Pipeline</h3>
+              <button type="button" class="btn btn--sm" id="crm-reset">Reset Sample Leads</button>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Client</th><th>Region</th><th>Need</th><th class="num">Value</th><th>Status</th><th>Action</th></tr>
+                </thead>
+                <tbody id="crm-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proposal & Invoice Builder -->
+        <div id="spanel-proposal" hidden class="grid-2">
+          <div class="surface-block stack">
+            <h3 style="margin:0;">Proposal &amp; Payment-Link Generator</h3>
+            <div class="form-grid">
+              <div class="field"><label for="p-client">Client Name / Company</label><input id="p-client" class="input" maxlength="120" value="Acme Consulting LLC" /></div>
+              <div class="field"><label for="p-project">Project / Sprint Title</label><input id="p-project" class="input" maxlength="140" value="Zero-to-Launch Website + Lead Automation Sprint" /></div>
+              <div class="field"><label for="p-price">Fixed Price (include currency)</label><input id="p-price" class="input mono" maxlength="40" value="$1,299 USD" /></div>
+              <div class="field"><label for="p-days">Timeline</label><input id="p-days" class="input" maxlength="60" value="14 days" /></div>
+            </div>
+            <div class="field"><label for="p-scope">Deliverables (one per line)</label><textarea id="p-scope" class="textarea">Responsive conversion website + WCAG 2.1 AA check
+Interactive ROI/intake calculator lead magnet
+Google Sheets + Apps Script automated email alerts
+Automated Playwright smoke tests & QA release report</textarea></div>
+            <div class="field"><label for="p-paylink">Your Payment Link (Razorpay / Polar / Stripe / Whop)</label><input id="p-paylink" class="input mono" type="url" placeholder="https://polar.sh/your-product or https://rzp.io/..." /></div>
+            <div class="chip-row">
+              <button type="button" class="btn btn--primary" id="p-copy">Copy Proposal</button>
+              <button type="button" class="btn" id="p-print">Print / Save PDF</button>
+            </div>
+          </div>
+          <div class="surface-block stack" id="p-preview"></div>
+        </div>
+
+        <!-- Scripts -->
+        <div id="spanel-scripts" hidden class="grid-2"></div>
+      </section>
+
+      <!-- 7. LAUNCH KIT: CONTENT + AUTOMATION + FAQ -->
+      <section id="view-launch" class="view-panel" hidden role="tabpanel" aria-labelledby="tab-launch">
+        <div class="section-head">
+          <p class="eyebrow">06 / VIRAL CONTENT, $0 STACK &amp; FAQ</p>
+          <h2>Everything you need to start getting global clients today.</h2>
+          <p>12 repeatable short-form video formats, 30 ready-to-record Reel/Shorts/TikTok hooks, honest human-vs-AI launch checklist, and FAQ.</p>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:24px;">
+          <div class="surface-block">
+            <h3 style="margin:0 0 12px;">What Is Automated vs. What You Do</h3>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Function</th><th>Owner</th></tr></thead>
+                <tbody>
+                  <tr><td>Strategy, Segmentation, UVP, TAM/SAM/SOM &amp; 3-Yr P&amp;L</td><td><span class="badge badge--go">Automated</span></td></tr>
+                  <tr><td>Web App, Calculators, Proposal Builder &amp; QA Testing</td><td><span class="badge badge--go">Automated</span></td></tr>
+                  <tr><td>Lead Capture, Scoring, Sheet Logging &amp; Email Alerts</td><td><span class="badge badge--go">Automated*</span></td></tr>
+                  <tr><td>30 Video Hooks, DM/Email Scripts &amp; Support KB</td><td><span class="badge badge--go">Automated</span></td></tr>
+                  <tr><td>Bank Account, Tax/GST/KYC &amp; Payment Link Setup</td><td><span class="badge badge--pilot">Owner (You)</span></td></tr>
+                  <tr><td>Filming &amp; Posting to Your Own Instagram / YouTube</td><td><span class="badge badge--pilot">Owner (You)</span></td></tr>
+                  <tr><td>Live Discovery Calls &amp; Legal Terms Approval</td><td><span class="badge badge--pilot">Owner (You)</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="muted" style="font-size:0.76rem; margin:10px 0 0;">*Connect your free Google Apps Script URL in Sales &amp; CRM once to enable live email notifications.</p>
+          </div>
+          <div class="surface-block">
+            <h3 style="margin:0 0 12px;">30-Day Zero-Investment Execution Checklist</h3>
+            <ol class="secondary" style="margin:0; padding-left:20px; font-size:0.9rem; display:flex; flex-direction:column; gap:8px;">
+              <li><strong>Days 1–3:</strong> Pick 1 beachhead tier (e.g., US/UK B2B sprints at $1,299–$1,499 or India INR ₹24,999). Deploy this site free on Cloudflare Pages / Vercel.</li>
+              <li><strong>Days 4–5:</strong> Set up free Google Sheets + Apps Script webhook (`automations/`) + create your free Polar / Razorpay payment link.</li>
+              <li><strong>Days 6–20:</strong> Rule of 100 — send 15 personalized value-first teardowns/day + publish 3–5 no-face calculator demo Reels/Shorts per week.</li>
+              <li><strong>Days 21–30:</strong> Run discovery calls, close Client #1–#2, deliver via your AI agents + QA gate, and reinvest only 25% of received cash profit into `.com` &amp; growth.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="surface-block" style="margin-bottom:24px;">
+          <h3 style="margin:0 0 14px;">12 Proven Short-Form Video Formats (Mostly No-Face)</h3>
+          <div class="grid-3" id="formats-grid"></div>
+        </div>
+
+        <div class="surface-block" style="margin-bottom:24px;">
+          <div class="row-between" style="margin-bottom:12px;">
+            <h3 style="margin:0;">30 Ready-to-Record Hooks (Click Any to Copy)</h3>
+            <button type="button" class="btn btn--sm" id="copy-all-hooks">Copy All 30 Hooks</button>
+          </div>
+          <div class="grid-2" id="hooks-grid"></div>
+        </div>
+
+        <div class="surface-block">
+          <h3 style="margin:0 0 8px;">Frequently Asked Questions</h3>
+          <div id="faq-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container row-between">
+        <div>
+          <strong style="color:var(--text-primary);">LaunchForge Global</strong> · Zero-Investment Business OS v1.0.0<br />
+          <span style="font-size:0.78rem;">No income guarantees. Every projection uses transparent, editable assumptions with Conservative / Base / Upside stress cases.</span>
+        </div>
+        <div class="mono" style="font-size:0.75rem;">WCAG 2.1 AA · Zero Paid APIs · Local-First CRM</div>
+      </div>
+    </footer>
+
+    <!-- Floating Real-Time Support Chat -->
+    <button type="button" id="chat-fab" class="chat-fab" aria-expanded="false" aria-controls="chat-drawer">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span>Chat Support</span>
+    </button>
+
+    <section id="chat-drawer" class="chat-drawer" hidden role="dialog" aria-label="Real-Time Support Chat">
+      <div class="chat-head">
+        <div>
+          <div style="font-weight:700; font-size:0.92rem;">LaunchForge Support</div>
+          <div class="mono muted" style="font-size:0.7rem;" id="chat-mode-label">Instant AI Mode · CRM Sync Ready</div>
+        </div>
+        <button type="button" id="chat-close" class="icon-btn" aria-label="Close chat" style="width:34px;height:34px;">×</button>
+      </div>
+      <div id="chat-body" class="chat-body" aria-live="polite"></div>
+
+      <div id="chat-lead-box" class="chat-lead-box" hidden>
+        <div style="font-size:0.78rem; font-weight:600; color:var(--accent-primary);">Request Human Follow-Up / Book Sprint</div>
+        <input id="cl-name" class="input" type="text" placeholder="Your name" maxlength="100" style="padding:7px 10px; font-size:0.82rem;" />
+        <input id="cl-email" class="input" type="email" placeholder="Your email" maxlength="160" style="padding:7px 10px; font-size:0.82rem;" />
+        <input id="cl-need" class="input" type="text" placeholder="What do you need help with?" maxlength="400" style="padding:7px 10px; font-size:0.82rem;" />
+        <div style="display:flex; gap:6px;">
+          <button type="button" id="cl-submit" class="btn btn--sm btn--primary" style="flex:1;">Send to CRM</button>
+          <button type="button" id="cl-cancel" class="btn btn--sm">Cancel</button>
+        </div>
+      </div>
+
+      <div class="chat-foot">
+        <div class="chip-row" style="gap:5px;">
+          <button type="button" class="chip chat-quick" style="min-height:28px; padding:3px 9px; font-size:0.72rem;" data-q="Pricing & PPP">Pricing</button>
+          <button type="button" class="chip chat-quick" style="min-height:28px; padding:3px 9px; font-size:0.72rem;" data-q="Can I start with $0?">$0 Start</button>
+          <button type="button" class="chip chat-quick" style="min-height:28px; padding:3px 9px; font-size:0.72rem;" data-q="Payment gateway fees">Fees</button>
+          <button type="button" class="chip" id="chat-escalate-btn" style="min-height:28px; padding:3px 9px; font-size:0.72rem; border-color:var(--accent-primary); color:var(--accent-primary);">Book / Human</button>
+        </div>
+        <form id="chat-form" class="chat-input-row">
+          <label for="chat-input" class="sr-only">Message support</label>
+          <input id="chat-input" class="input" type="text" placeholder="Ask about pricing, TAM, $0 launch..." maxlength="500" style="padding:8px 10px; font-size:0.84rem;" />
+          <button type="submit" class="btn btn--sm btn--primary">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
+
+    <script src="js/data.js" defer></script>
+    <script src="js/engines.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
