@@ -81,5 +81,7 @@ for (const a of DATA.agents) {
 }
 assert.equal(ENG.matchSupportChat("I want to book a call", DATA.chatKB).escalate, true);
 assert.ok(ENG.matchSupportChat("stripe vs razorpay fees", DATA.chatKB).reply.includes("2.36%"));
+assert.ok(ENG.matchSupportChat("What are Razorpay fees?", DATA.chatKB).reply.includes("2.36%"));
+assert.ok(ENG.matchSupportChat("Payment gateway fees", DATA.chatKB).reply.includes("2.36%"));
 
 console.log("ALL ENGINE UNIT TESTS PASSED (Viability, TAM/SAM/SOM, Gateways, 36-Mo P&L, Budget, UVP, 6 Consultants, Chat KB)");
